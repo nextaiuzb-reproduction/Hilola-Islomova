@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#091724">
+<title>Hilola Islomova | Akademik Portfolio</title>
+<meta name="description" content="Hilola Eshxonovna Islomovaning akademik va professional portfolio sayti.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#091724;--blue:#0f2537;--teal:#0d9488;--gold:#d4af37;--muted:#64748b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,sans-serif;color:#253449;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;background:#fffffff2;backdrop-filter:blur(14px);z-index:10;border-bottom:1px solid #e5eaf0}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:43px;height:43px;background:var(--blue);color:var(--gold);border-radius:12px;display:grid;place-items:center;font-weight:800}
+.brand strong{display:block;color:var(--blue);font-size:15px}
+.brand small{color:var(--teal);font-size:10px;letter-spacing:2px;font-weight:800}
+nav{display:flex;gap:18px;font-size:12px;font-weight:700}
+nav a:hover{color:var(--teal)}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{background:radial-gradient(circle at 15% 20%,#0d948844,transparent 38%),radial-gradient(circle at 85% 80%,#d4af3730,transparent 38%),linear-gradient(130deg,#06101a,#0f2537);color:white;padding:90px 0}
+.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:55px;align-items:center}
+.eyebrow{display:inline-block;color:var(--gold);border:1px solid #d4af3770;border-radius:30px;padding:7px 16px;font-size:11px;letter-spacing:1.5px}
+h1{font:800 clamp(38px,5.5vw,67px)/1.15 'Plus Jakarta Sans',sans-serif;margin:24px 0}
+.gradient{background:linear-gradient(90deg,#d4af37,#fde68a,#14b8a6);background-clip:text;color:transparent}
+.subtitle{color:#14b8a6;font-weight:700;font-size:18px}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
+.tags span{padding:7px 12px;border:1px solid #ffffff30;border-radius:9px;background:#ffffff10;font-size:12px}
+.intro{color:#cbd5e1;max-width:630px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 20px;border-radius:10px;font-size:13px;font-weight:700;transition:.2s}
+.btn:hover{transform:translateY(-3px)}
+.primary{background:var(--teal);color:white}
+.secondary{border:1px solid #ffffff50;color:white}
+.profile{text-align:center}
+.photo{width:280px;height:320px;max-width:100%;margin:auto;border:4px solid var(--gold);border-radius:25px;overflow:hidden;position:relative;background:#132f4c}
+.photo img{width:100%;height:100%;object-fit:cover}
+.fallback{height:100%;display:none;align-items:center;justify-content:center;flex-direction:column;color:var(--gold);font-size:16px}
+.fallback span{font-size:55px}
+.photo-caption{position:absolute;bottom:0;width:100%;padding:30px 10px 12px;background:linear-gradient(transparent,#091724);color:white;font-weight:700}
+.stats{display:grid;grid-template-columns:1fr 1fr;max-width:340px;margin:18px auto 0;padding:17px;background:#ffffff12;border:1px solid #ffffff30;border-radius:16px}
+.stats strong{display:block;font-size:29px;color:var(--gold)}
+.stats div:nth-child(2) strong{color:#14b8a6}
+.stats span{font-size:11px;color:#cbd5e1}
+section{padding:82px 0}
+.label{font-size:11px;letter-spacing:2px;color:var(--teal);font-weight:800}
+h2{font:800 clamp(27px,4vw,38px) 'Plus Jakarta Sans',sans-serif;color:var(--blue);margin:8px 0}
+.line{width:55px;height:4px;background:var(--gold);border-radius:5px;margin:15px 0 25px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.about p{color:#526173;margin-bottom:16px}
+.highlight{padding:18px;background:#eaf8f6;border-left:4px solid var(--teal);border-radius:9px;font-size:14px}
+.soft{background:#f5f8fa}
+.center{text-align:center}
+.center p{color:var(--muted);max-width:650px;margin:12px auto}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:35px}
+.card{background:white;padding:24px;border:1px solid #e5eaf0;border-radius:17px;transition:.25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 30px #0f253715}
+.card .icon{font-size:27px;color:var(--teal)}
+.card .number{color:var(--gold);font-weight:800;margin-top:18px}
+.card h3{font-size:15px;color:var(--blue);margin:8px 0}
+.card p{font-size:13px;color:var(--muted)}
+.publications{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.pub{background:var(--blue);color:white;padding:30px;border-radius:18px}
+.pub:nth-child(2){background:linear-gradient(130deg,#0d9488,#075e58)}
+.pub strong{font-size:46px;display:block;color:var(--gold)}
+.pub h3{font-size:17px}
+.pub p{font-size:13px;color:#d6e3e8}
+.search{width:100%;padding:14px;border:1px solid #dce3ea;border-radius:9px;margin:20px 0}
+.software{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.software article{background:white;border:1px solid #e5eaf0;border-radius:17px;overflow:hidden}
+.software-head{background:var(--blue);color:white;padding:27px}
+.software-head h3{font-size:27px;color:var(--gold)}
+.software-body{padding:25px;color:var(--muted);font-size:14px}
+.ai{background:linear-gradient(130deg,#06101a,#0f2537);color:white}
+.ai h2{color:white}
+.ai .card{background:#ffffff0d;border-color:#ffffff25}
+.ai .card h3{color:white}
+.ai .card p{color:#cbd5e1}
+.award{margin-top:30px;padding:40px;text-align:center;border-radius:18px;background:#f5f8fa}
+.award .icon{font-size:45px;color:var(--gold)}
+.award p{color:var(--muted);max-width:650px;margin:auto}
+.contact{margin-top:30px;padding:40px 20px;text-align:center;background:white;border:1px solid #e5eaf0;border-radius:20px}
+.contact p{color:var(--muted);max-width:600px;margin:12px auto}
+footer{background:#06101a;color:white;padding:30px 0}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer small{color:#94a3b8}
+.reveal{animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){
+nav{display:none}.menu{display:block}
+nav.open{display:flex;position:absolute;top:76px;left:0;right:0;background:white;padding:20px;flex-direction:column}
+.hero-grid,.about{grid-template-columns:1fr}
+.profile{grid-row:1}
+.cards{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.hero{padding:60px 0}
+section{padding:60px 0}
+.cards,.publications,.software{grid-template-columns:1fr}
+.photo{width:235px;height:270px}
+.footer{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<a href="#home" class="brand"><div class="logo">HI</div><div><strong>HILOLA ISLOMOVA</strong><small>ACADEMIC PORTFOLIO</small></div></a>
+<button class="menu" id="menu" aria-label="Menyu">☰</button>
+<nav id="navigation">
+<a href="#home">Bosh sahifa</a><a href="#about">Men haqimda</a><a href="#research">Tadqiqotlar</a><a href="#publications">Nashrlar</a><a href="#software">Ishlanmalar</a><a href="#ai">AI Lab</a><a href="#contact">Aloqa</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div class="reveal">
+<span class="eyebrow">✦ AKADEMIK PORTFOLIO</span>
+<h1>Hilola Eshxonovna <span class="gradient">Islomova</span></h1>
+<div class="subtitle">Ilm-fan. Texnologiya. Innovatsiya.</div>
+<div class="tags"><span>Mustaqil tadqiqotchi</span><span>IT mutaxassisi</span><span>Frontend dasturchi</span></div>
+<p class="intro">Axborot texnologiyalari, elektron kutubxonalar, avtomatlashtirilgan axborot tizimlari va sun’iy intellekt yo‘nalishlarida ilmiy hamda amaliy faoliyat olib boruvchi mutaxassis.</p>
+<div class="actions"><a class="btn primary" href="#publications">Ilmiy nashrlar ↓</a><a class="btn secondary" href="#ai">Sun’iy Intellekt Lab</a></div>
+</div>
+<div class="profile reveal">
+<div class="photo">
+<img src="profile.jpg" alt="Hilola Islomova" onerror="this.style.display='none';document.getElementById('fallback').style.display='flex'">
+<div class="fallback" id="fallback"><span>👩‍🎓</span>Profil rasmi</div>
+<div class="photo-caption">Hilola Islomova<br><small>Researcher & IT Specialist</small></div>
+</div>
+<div class="stats"><div><strong>24</strong><span>Qo‘llanma va monografiya</span></div><div><strong>177+</strong><span>Maqola va tezislar</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container about">
+<div class="reveal">
+<span class="label">AKADEMIK PROFIL</span><h2>Men haqimda</h2><div class="line"></div>
+<p><b>Hilola Eshxonovna Islomova</b> — axborotlashtirish, axborot-kutubxona tizimlari, dasturiy ta’minot va raqamli texnologiyalar yo‘nalishlarida ilmiy-pedagogik hamda amaliy faoliyat olib boruvchi mutaxassis.</p>
+<p>U korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi <b>KARMAT</b> ishlab chiquvchilaridan biri hisoblanadi. Elektron kutubxonalar yaratish va ma’lumotlar bazalarini shakllantirish bo‘yicha tajribaga ega.</p>
+<p>Hozirda IT sohasida faoliyat yuritadi va axborotlashtirish sohasida mustaqil tadqiqotchi. Avval Oliy ta’lim tizimi kadrlarini qayta tayyorlash va malakasini oshirish instituti «Axborot texnologiyalari» kafedrasi katta o‘qituvchisi bo‘lgan.</p>
+<div class="highlight"><b>Professional maqsad:</b> ilm-fan va zamonaviy texnologiyalarni uyg‘unlashtirish orqali innovatsion yechimlar yaratish.</div>
+</div>
+<div class="reveal">
+<span class="label">ASOSIY YO‘NALISHLAR</span><h2>Tadqiqot faoliyati</h2><div class="line"></div>
+<div class="card"><span class="icon">▤</span><h3>Axborot-kutubxona tizimlari</h3><p>Avtomatlashtirish va raqamli boshqaruv.</p></div><br>
+<div class="card"><span class="icon">▦</span><h3>Elektron kutubxonalar</h3><p>Elektron resurslar va ma’lumotlar bazalari.</p></div><br>
+<div class="card"><span class="icon">⌘</span><h3>Dasturiy ta’minot</h3><p>Axborot tizimlari va veb texnologiyalar.</p></div><br>
+<div class="card"><span class="icon">✧</span><h3>Sun’iy intellekt</h3><p>AI texnologiyalari va avtonom agentlar.</p></div>
+</div>
+</div>
+</section>
+
+<section class="soft" id="research">
+<div class="container">
+<div class="center"><span class="label">ILMIY IZLANISHLAR</span><h2>Tadqiqot yo‘nalishlari</h2><p>Axborot texnologiyalari va raqamli innovatsiyalar sohasidagi ilmiy-amaliy izlanishlar.</p></div>
+<div class="cards">
+<div class="card"><span class="icon">▤</span><div class="number">01</div><h3>Kutubxona tizimlari</h3><p>Axborot-kutubxona jarayonlarini avtomatlashtirish.</p></div>
+<div class="card"><span class="icon">☁</span><div class="number">02</div><h3>Elektron resurslar</h3><p>Elektron kutubxonalar va raqamli axborot resurslari.</p></div>
+<div class="card"><span class="icon">▦</span><div class="number">03</div><h3>Ma’lumotlar bazalari</h3><p>Bibliografik ma’lumotlarni boshqarish.</p></div>
+<div class="card"><span class="icon">✧</span><div class="number">04</div><h3>Sun’iy intellekt</h3><p>AI va avtonom agentlar texnologiyalari.</p></div>
+</div>
+</div>
+</section>
+
+<section id="publications">
+<div class="container">
+<span class="label">ILMIY MEROS</span><h2>Ilmiy nashrlar</h2>
+<p style="color:#64748b">Ilmiy faoliyat davomida tayyorlangan qo‘llanmalar, monografiyalar, maqolalar va tezislar.</p>
+<div class="publications">
+<div class="pub"><strong>24</strong><h3>Qo‘llanma va monografiyalar</h3><p>O‘quv-uslubiy va ilmiy nashrlar.</p></div>
+<div class="pub"><strong>177+</strong><h3>Maqola va tezislar</h3><p>Ilmiy maqolalar va konferensiya materiallari.</p></div>
+</div>
+<h3 style="margin-top:35px;color:#0f2537">Nashrlar katalogi</h3>
+<input class="search" id="search" placeholder="Nashr turini qidiring...">
+<div class="cards" id="catalog">
+<div class="card"><span class="icon">▤</span><h3>Monografiyalar</h3><p>Qo‘llanmalar va monografiyalar. Jami 24 ta nashr.</p></div>
+<div class="card"><span class="icon">▧</span><h3>Ilmiy maqolalar</h3><p>Ilmiy jurnallarda chop etilgan maqolalar.</p></div>
+<div class="card"><span class="icon">✎</span><h3>Tezislar</h3><p>Ilmiy konferensiya materiallari.</p></div>
+</div>
+<p id="empty" hidden>Mos nashr topilmadi.</p>
+</div>
+</section>
+
+<section class="soft" id="software">
+<div class="container">
+<span class="label">TEXNOLOGIK YECHIMLAR</span><h2>Dasturiy ishlanmalar</h2>
+<div class="software">
+<article><div class="software-head"><h3>KARMAT</h3><p>Avtomatlashtirilgan axborot tizimi</p></div><div class="software-body">Korporativ axborot-resurs markazlarining avtomatlashtirilgan tizimi. Hilola Islomova ushbu tizim ishlab chiquvchilaridan biri hisoblanadi.</div></article>
+<article><div class="software-head"><h3>Elektron resurslar</h3><p>Raqamli axborot yechimlari</p></div><div class="software-body">Elektron kutubxonalar yaratish, bibliografik ma’lumotlar bazalarini shakllantirish va axborot resurslarini tizimlashtirish.</div></article>
+</div>
+</div>
+</section>
+
+<section class="ai" id="ai">
+<div class="container">
+<div class="center"><span class="label" style="color:#14b8a6">FUTURE TECHNOLOGIES</span><h2>Sun’iy Intellekt Lab</h2><p style="color:#cbd5e1">Sun’iy intellekt, aqlli axborot tizimlari va avtonom AI agentlari yo‘nalishidagi ilmiy qiziqishlar.</p></div>
+<div class="cards">
+<div class="card"><span class="icon">✧</span><h3>Artificial Intelligence</h3><p>Sun’iy intellekt texnologiyalari va ularning axborot tizimlarida qo‘llanilishi.</p></div>
+<div class="card"><span class="icon">⚙</span><h3>AI Agents</h3><p>Avtonom agentlar va aqlli avtomatlashtirish imkoniyatlari.</p></div>
+<div class="card"><span class="icon">⌕</span><h3>Smart Information</h3><p>Axborotni izlash, tasniflash va undan samarali foydalanish.</p></div>
+</div>
+</div>
+</section>
+
+<section id="awards">
+<div class="container">
+<span class="label">PROFESSIONAL NATIJALAR</span><h2>Mukofotlar va yutuqlar</h2>
+<div class="award"><div class="icon">🏆</div><h3>Akademik yutuqlar</h3><p>Ushbu bo‘limga mavjud mukofotlar, sertifikatlar, diplomlar va ilmiy e’tiroflarning nomlari hamda rasmlarini qo‘shish mumkin.</p></div>
+</div>
+</section>
+
+<section class="soft" id="contact">
+<div class="container center">
+<span class="label">ALOQA</span><h2>Bog‘lanish</h2><p>Ilmiy hamkorlik va professional muloqot uchun.</p>
+<div class="contact"><h3>Hamkorlikka ochiqman</h3><p>Ilmiy izlanishlar, axborot texnologiyalari, raqamli kutubxonalar va innovatsion loyihalar bo‘yicha muloqot qilish mumkin.</p>
+<div class="actions" style="justify-content:center"><a class="btn primary" href="mailto:EMAIL_MANZILINGIZ">✉ Email</a><a class="btn" style="background:#229ed9;color:white" href="https://t.me/TELEGRAM_USERNAME">Telegram</a></div>
+<small style="color:#64748b">Email va Telegram manzillarini o‘zingiznikiga almashtiring.</small>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="container footer"><div><b>HILOLA ISLOMOVA</b><br><small>Akademik portfolio</small></div><a href="#home">Yuqoriga ↑</a><small>© <span id="year"></span> Hilola Islomova</small></div></footer>
+
+<script>
+const menu=document.getElementById('menu');
+const nav=document.getElementById('navigation');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('search').addEventListener('input',e=>{
+ const q=e.target.value.toLocaleLowerCase('uz');
+ let count=0;
+ document.querySelectorAll('#catalog .card').forEach(card=>{
+  const show=card.textContent.toLocaleLowerCase('uz').includes(q);
+  card.hidden=!show;
+  if(show)count++;
+ });
+ document.getElementById('empty').hidden=count>0;
+});
+</script>
+</body>
+</html>
